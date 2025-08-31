@@ -1,0 +1,1 @@
+we store our password in database in hashcode using bcrypt 
